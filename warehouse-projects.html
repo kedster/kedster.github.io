@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Seth Keddy’s warehouse systems portfolio: digital twin prototyping, integration testing, and operations design.">
+<title>Warehouse Systems Projects | Seth Keddy</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--card:#15151b;--line:#333340;--text:#f6f6fa;--muted:#c0c3cf;--accent:#68e8ed}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+main{max-width:68rem;margin:auto;padding:2rem clamp(1rem,5vw,4rem) 4rem}
+a{color:var(--accent);text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--accent);outline-offset:.25rem}
+header{padding:clamp(2rem,7vw,5rem) 0 2rem}
+h1,h2,h3{line-height:1.18;letter-spacing:-.03em}
+h1{font-size:clamp(2.5rem,8vw,5rem);max-width:16ch;margin:.25em 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:.2em 0 .65em}
+p{max-width:68ch} .intro{color:var(--muted);font-size:1.125rem}
+.kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.09em;text-transform:uppercase}
+.topic-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;padding:0;list-style:none}
+.feature,article{background:var(--card);border:1px solid var(--line);border-radius:.85rem;padding:clamp(1.15rem,4vw,2rem);scroll-margin-top:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1rem;margin-top:1rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.7rem;padding:0;list-style:none}
+.steps li{padding:.8rem;border:1px solid var(--line);border-radius:.5rem}
+.steps b{display:block;color:var(--accent)}
+figcaption,footer{color:var(--muted);font-size:.93rem}
+figure{margin:1.25rem 0 0}
+footer{padding-top:2rem}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Portfolio"><a href="index.html#projects">← Back to featured projects</a></nav>
+<header>
+<p class="kicker">Seth Keddy · Engineering portfolio</p>
+<h1>Warehouse Systems Projects</h1>
+<p class="intro">I connect warehouse-floor workflows to the systems and data behind them. These projects show how I explored inventory visibility, tested ERP and WMS handoffs, and translated operational requirements into controls and measures.</p>
+<nav aria-label="Case studies">
+<ul class="topic-links">
+<li><a href="#digital-twin">Digital twin</a></li>
+<li><a href="#integration-testing">Integration testing</a></li>
+<li><a href="#inventory-controls">Inventory controls</a></li>
+<li><a href="#operations-metrics">Operations metrics</a></li>
+<li><a href="#production-planning">Production planning</a></li>
+</ul>
+</nav>
+</header>
+<section class="feature" id="digital-twin" aria-labelledby="twin-heading">
+<p class="kicker">Warehouse prototype</p>
+<h2 id="twin-heading">Warehouse Operations Digital Twin</h2>
+<p>A stock report can tell you what is on hand without showing where the stock sits. I built a prototype that put warehouse layout, storage locations, inventory, and stock health in the same view.</p>
+<p>The prototype explored how an operator could move from a location on the layout to what it held and then to a stock exception worth investigating.</p>
+<figure>
+<ol class="steps">
+<li><b>1. Locate</b>Find a storage location in the layout.</li>
+<li><b>2. Inspect</b>Review the inventory represented there.</li>
+<li><b>3. Investigate</b>Identify a stock exception for follow-up.</li>
+</ol>
+<figcaption>Illustrative walkthrough, not a live integration or an employer screenshot.</figcaption>
+</figure>
+</section>
+<div class="grid">
+<article id="integration-testing" aria-labelledby="uat-heading">
+<p class="kicker">Hands-on UAT</p>
+<h2 id="uat-heading">SAP–WMS Integration Testing</h2>
+<p>I led and ran two rounds of warehouse user acceptance testing across receiving, shipping, and returns. I traced transactions between SAP S/4HANA and Körber WMS, recorded results, and flagged goods-receipt posting discrepancies for IT.</p>
+<p>One useful discipline was to check the prerequisite records before classifying a missing posting as an integration defect. A blocked test and a failed transaction require different next steps.</p>
+</article>
+<article id="inventory-controls" aria-labelledby="controls-heading">
+<p class="kicker">Workflow design and pilot preparation</p>
+<h2 id="controls-heading">Lot, Shelf-Life, and Inventory Controls</h2>
+<p>I mapped current and proposed warehouse workflows for lot tracking, expiry-based stock rotation, and exception handling. I reconciled starting inventory in test and production to prepare comparable pilot scenarios.</p>
+<p>The design work included deciding where lot and expiry data should be checked and where a discrepancy should go for review.</p>
+</article>
+<article id="operations-metrics" aria-labelledby="metrics-heading">
+<p class="kicker">Measurement design</p>
+<h2 id="metrics-heading">Warehouse KPI Baseline</h2>
+<p>I defined what a future dashboard needed to measure before anyone could claim a process improvement. The baseline design covered receiving effort, inventory reconciliation, handoff time, and exception aging.</p>
+<p>I worked backward from each measure to its source records and the people who could verify it, keeping expected benefits separate from measured results.</p>
+</article>
+<article id="production-planning" aria-labelledby="wip-heading">
+<p class="kicker">Concept mockup</p>
+<h2 id="wip-heading">Production Space and WIP Planning</h2>
+<p>I mocked up a planning view for work-in-progress staging and assembly. The question was whether a planner could see what needed space, where it could fit, and which moves would affect the next step.</p>
+<p>This was separate from the warehouse digital twin: the mockup addressed production planning, while the twin explored warehouse layout and inventory visibility.</p>
+</article>
+</div>
+<footer>
+<p>Selected work, generalized for public review. The warehouse prototype was part of my professional work; <strong>Distribution Atlas</strong> is a separate personal prototype built with synthetic data. No employer assets or operational records are included.</p>
+</footer>
+</main>
+</body>
+</html>
